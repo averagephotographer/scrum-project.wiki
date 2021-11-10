@@ -1,14 +1,15 @@
 Welcome to the scrum-project wiki!
 
-# Here is a list the features we added:
-## heading 2
-# Colton's Feature
+Here is a list the features we added:
 
-## Chris's Feature
 
-# Jennifer's Feature
 
-# Sadiat's Feature
-## heading 2
-### heading 3
-# Trinh's Feature
+### Colton's Feature
+
+### Chris's Feature
+
+### Jennifer's Feature
+
+### Sadiat's Feature
+
+### Trinh's Feature
