@@ -1,7 +1,7 @@
 Implementation: Visual Studio has a GUI that allows the user to add features such as Windows Form and buttons, and it creates a class automatically for that window form. I added the functionality to these buttons and a background image. 
 
 
-The Win screen appears when the player defeats KoolAidMan. I added a boolean `bool bossFightStarted = false;` at the top of the `FrmBattle`. It checks whether the player is fighting KoolAidMan and if they are, then it would be set to true. I added this part in `FrmBattle`:
+The Win Screen appears when the player defeats KoolAidMan. I added a boolean `bool bossFightStarted = false;` at the top of the `FrmBattle`. It checks whether the player is fighting KoolAidMan and if they are, then it would be set to true. I added this part in `FrmBattle`:
 
 ```
 if (bossFightStarted == true) {
