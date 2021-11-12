@@ -13,7 +13,8 @@ The new game mode that I added was ghost mode which is just where all of the ene
 * This required a global variable that is set true when the ghost mode is selected.
 
 In the code:
-`if (invisibleEnemies == false)
+```
+if (invisibleEnemies == false)
       {
         RandomEnemies();
       }
@@ -24,4 +25,5 @@ In the code:
         picEnemyDorittoMan.Visible = false;
         picEnemyKnife.Visible = false;
         picEnemyGrapeKoolAid.Visible = false;
-      }`
+      }
+```
