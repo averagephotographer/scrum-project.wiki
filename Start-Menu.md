@@ -14,7 +14,7 @@ Technical Stuff:
 
 The technical side of this feature is pretty straight forward as most of it was done using the GUI provided by Visual Studio. To add the functionality of the buttons I added the onCLick action code that would do what we wanted for each respoctive button:
 
-Exit: Gave the command "System.Windows.Forms.Application.Exit();" to close out the game.
+Exit: Gave the command `System.Windows.Forms.Application.Exit();` to close out the game.
 
 Start: This one closes the current main menu you are on to avoid having multiple instances then it will create an instance of the mode selection page and show it.
 
