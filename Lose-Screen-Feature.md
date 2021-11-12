@@ -11,7 +11,7 @@ else if (player.Health <= 0) {
 }
 ```
 
-This if-statement checks if the player's health is 0 and if it is, then close the FrmBattle window and open the loseScreen window. 
+This if-statement checks if the player's health is 0 and if it is, then close the FrmBattle window and show LoseScreen. 
 The LoseScreen window has a background image and 2 buttons, Main Menu and Exit.
 
 Inside _LoseScreen.cs_:
