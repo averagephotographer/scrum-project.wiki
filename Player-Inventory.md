@@ -9,5 +9,5 @@ public Collider Collider { get; private set; }
 ```
 1. The `Img` parameter is the image in the FrmLevel.Design form that corresponds to the item.
 2. The `Position` parameter is where the item is located.
-3. * ``The `Collider` parameter holds a rectangle collider for the player to run into.
+3. The `Collider` parameter holds a rectangle collider for the player to run into.
 
