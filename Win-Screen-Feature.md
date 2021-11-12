@@ -19,5 +19,6 @@ The WinScreen window has a background image and 2 buttons, Main Menu and Exit.
 
 Inside _WinScreen.cs_:
 * The background image was added using `this.BackgroundImage = Properties.Resources.WinScreenPicture;` 
-* `Application.Restart();` was used for the Main Menu button to go back since it is the first screen that opens when the game starts. * `System.Windows.Forms.Application.Exit();` is used to exit out of the program entirely.
+* `Application.Restart();` was used for the Main Menu button to go back since it is the first screen that opens when the game starts. 
+* `System.Windows.Forms.Application.Exit();` is used to exit out of the program entirely.
 * There is also `this.ControlBox = false;`, which hides the resize and exit button so that the user is forced to use the buttons to exit or go back to the main menu normally. 
