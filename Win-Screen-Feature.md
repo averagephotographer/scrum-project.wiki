@@ -14,7 +14,7 @@ if (bossFightStarted == true) {
 }
 ```
 
-The second if-statement checks if the KoolAidMan's health is 0 and if it is, then close the FrmBattle window and open the WinScreen. 
+The second if-statement checks if the KoolAidMan's health is 0 and if it is, then close the FrmBattle window and show WinScreen. 
 The WinScreen window has a background image and 2 buttons, Main Menu and Exit. 
 
 Inside _WinScreen.cs_:
